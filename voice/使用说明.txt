@@ -1,0 +1,18 @@
+云依 C1 · Qwen A
+千千工作台篇的普通话配音音色
+
+有支持参考音频的 Qwen3-TTS 工具时
+1. 选择 Qwen3-TTS-12Hz-0.6B-Base，进入 Voice Clone 或参考音频模式。
+2. 上传 reference.wav，将 reference.txt 的整句复制到“参考文本”。
+3. 在“合成文本”单独填你要读的内容。语言选中文，关闭“只提取声纹”。
+4. 点击生成，试听后导出 WAV。长文建议每行 15 至 30 字，按语义换行。
+
+试读
+每天打开新对话，她都在这里等我。
+
+没有配音工具时，可下载配套的本地配音室
+https://github.com/WeedyRosmontis/yunyi-voice/releases/latest/download/Yunyi-Studio.zip
+
+voice.json 是本项目的参数记录。其他工具通常只需要音频和参考文本。
+这是一段合成角色声线，可用于生成自己的旁白和视频配音。分享作品时建议注明 AI 合成。
+作者与更新地址 https://github.com/WeedyRosmontis/yunyi-voice

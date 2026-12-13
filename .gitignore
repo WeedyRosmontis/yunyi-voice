@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+outputs/
+*.log
+*.safetensors
+*.pt
+.env
+.DS_Store
+.tools/

@@ -1,0 +1,21 @@
+[project]
+name = "yunyi-voice"
+version = "1.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "qwen-tts==0.1.1", "torch==2.8.0", "torchaudio==2.8.0",
+  "numpy>=1.26,<2.4", "soundfile>=0.12", "huggingface-hub>=0.36,<1",
+  "gradio>=5.49,<6"
+]
+
+[tool.uv]
+environments = ["sys_platform == 'win32' and platform_machine == 'AMD64'", "sys_platform == 'linux' and platform_machine == 'x86_64'"]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchaudio = { index = "pytorch-cpu" }

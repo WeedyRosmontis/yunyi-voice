@@ -1,0 +1,15 @@
+{
+  "name": "云依 C1 · Qwen A",
+  "id": "qwen_c1_gentle_a",
+  "reference": "reference.wav",
+  "reference_text": "窗外的雨已经停了。你若还记得那首歌，今晚，我想再轻轻唱给你听。",
+  "sha256": "77f837058e76cef90d0179b5586df8702fee930bd79775a31f8b8d33de1508ae",
+  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+  "revision": "5d83992436eae1d760afd27aff78a71d676296fc",
+  "language": "Chinese",
+  "seed": 42,
+  "x_vector_only_mode": false,
+  "non_streaming_mode": true,
+  "max_new_tokens": 180,
+  "subtalker_dosample": false
+}
